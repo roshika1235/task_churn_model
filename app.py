@@ -1,3 +1,4 @@
+
 import pickle
 import streamlit as st
 import pandas as pd
@@ -92,7 +93,7 @@ col1, col2, col3 = st.columns(3)
 
 with col1:
 
-    
+    customerID = st.text_input("Customer ID")
 
     gender = st.selectbox("Gender",["Male","Female"])
 
@@ -203,6 +204,7 @@ Payment_map = {
 # Create DataFrame
 # -----------------------------
 input_df = pd.DataFrame([{
+    "customerID":customerID,
     "gender":gender,
     "SeniorCitizen":SeniorCitizen,
     "Partner":Partner,
